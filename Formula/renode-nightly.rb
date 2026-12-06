@@ -12,8 +12,8 @@ class RenodeNightly < Formula
 
   bottle do
     root_url "builds.renode.io/brew"
-    rebuild 156
-    sha256 cellar: :any, arm64_golden_gate: "bc655f29a2b8f7da52a7bd23566b1a29b85b656eff084d6a3b179cd71b020bf5"
+    rebuild 157
+    sha256 cellar: :any, arm64_golden_gate: "f1bb74f446f7728db5942632229ed58024837322952d8e1b3f5afd6729af5696"
   end
 
   depends_on "binutils" => :build
