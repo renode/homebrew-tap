@@ -4,8 +4,8 @@ class RenodeNightly < Formula
   desc "Antmicro's open source simulation and development framework for embedded systems"
   homepage "https://renode.io"
   url "https://github.com/renode/renode.git",
-      revision: "93cc2400fb754f6d14e9360163a1ac8d73f886f1"
-  version "1.17.1-20261223"
+      revision: "55dd4736f080954593529ba3205814b7055b65dd"
+  version "1.17.1-20261224"
   license "MIT"
 
   head "https://github.com/renode/renode.git", branch: "master"
