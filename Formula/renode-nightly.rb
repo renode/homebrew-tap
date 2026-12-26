@@ -5,7 +5,7 @@ class RenodeNightly < Formula
   homepage "https://renode.io"
   url "https://github.com/renode/renode.git",
       revision: "55dd4736f080954593529ba3205814b7055b65dd"
-  version "1.17.1-20261224"
+  version "1.17.1-20261226"
   license "MIT"
 
   head "https://github.com/renode/renode.git", branch: "master"
